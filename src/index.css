@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@font-face {
+    font-family: f1;
+    src: url(./assets/NohemiB.ttf);
+}
+@font-face {
+    font-family: f2;
+    src: url(./assets/NohemiR.ttf);
+}
+*{
+    font-family: f1;
+}
+.navbar {
+  background: rgba(255, 255, 255, 0.404);
+   /* Optional: adds rounded corners */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* For compatibility */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  /* Add padding, height, etc. for the navbar's layout */
+}
