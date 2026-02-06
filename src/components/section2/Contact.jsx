@@ -47,7 +47,7 @@ const Contact = () => {
                    </div>
                    <div>
                       <p className='text-sm text-gray-400'>Email us at</p>
-                      <p className='font-semibold'>support@resumify.ai</p>
+                      <p className='font-semibold'>roshanjhajha76@gmail.com</p>
                    </div>
                 </div>
                 <div className='flex items-center gap-4 group cursor-pointer'>
@@ -56,7 +56,7 @@ const Contact = () => {
                    </div>
                    <div>
                       <p className='text-sm text-gray-400'>Call us</p>
-                      <p className='font-semibold'>+1 (555) 123-4567</p>
+                      <p className='font-semibold'>9100274468</p>
                    </div>
                 </div>
              </div>
